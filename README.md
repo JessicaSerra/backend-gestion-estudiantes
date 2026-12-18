@@ -21,8 +21,8 @@ RESTful API built to manage new student registration, authentication, PDF docume
 
 | Method | Endpoint | Description | Access |
 | :--- | :--- | :--- | :--- |
-| `POST` | `/api/users/create` | Register a new applicant | Public |
-| `POST` | `/api/users/login` | Authenticate user and return JWT | Public |
+| `POST` | `/api/user/create` | Register a new applicant | Public |
+| `POST` | `/api/user/login` | Authenticate user and return JWT | Public |
 | `POST` | `/api/file/upload` | Upload applicant PDF documents | Private (Applicant) |
 | `PUT` | `/api/file/verify-file/:id` | Approve or reject uploaded documents | Private (Admin) |
 | `GET` | `/api/post` | Retrieve published announcements | Private |
